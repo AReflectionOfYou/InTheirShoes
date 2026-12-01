@@ -1,0 +1,17 @@
+{
+  "name": "in-their-shoes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "In Their Shoes: a few minutes a week to see the world the way someone else might",
+  "license": "MIT",
+  "author": "Michael A. Heroux",
+  "scripts": {
+    "test": "node --test test/",
+    "build": "node tools/build.js",
+    "check": "node tools/build.js --check",
+    "site": "node tools/site.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

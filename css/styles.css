@@ -1,0 +1,199 @@
+/* In Their Shoes. Colors and fonts follow the A Reflection of You site (cream, navy, serif
+   headings); plum is this app's accent, for the "Understanding Each Other" group. */
+:root {
+  color-scheme: light;
+  --bg: #FAF5EA;
+  --card: #FFFDF8;
+  --ink: #1F2A44;
+  --ink-soft: #4A5468;
+  --line: #E4D9C6;
+  --accent: #5A3B7A;        /* plum: buttons and links; white text on it passes 4.5:1 */
+  --accent-strong: #472D62;
+  --accent-wash: #F1EAF6;
+  --note-wash: #FCEFD9;
+  --focus: #1F2A44;
+  --font-heading: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --radius: 1rem;
+  --shadow: 0 0.25rem 1rem rgb(31 42 68 / 8%);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap { width: min(100% - 2rem, 44rem); margin-inline: auto; }
+
+h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; line-height: 1.2; }
+h1 { font-size: clamp(1.9rem, 6vw, 2.5rem); margin: 0.5rem 0 0.5rem; }
+h2 { font-size: 1.4rem; margin: 0 0 0.75rem; }
+h3 { font-size: 1.15rem; margin: 1rem 0 0.5rem; }
+h4 { font-size: 1.05rem; margin: 0 0 0.5rem; }
+h1:focus { outline: none; }
+
+a { color: var(--accent); text-underline-offset: 0.18em; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--card); padding: 0.5rem 1rem; z-index: 10; }
+
+/* Top bar */
+.topbar { background: var(--card); border-bottom: 1px solid var(--line); }
+.topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3.5rem; flex-wrap: wrap; }
+.brand { display: inline-flex; align-items: center; gap: 0.5rem; color: var(--ink); text-decoration: none; font-family: var(--font-heading); font-weight: 600; font-size: 1.15rem; }
+.brand img { border-radius: 0.4rem; }
+.topbar nav { display: flex; gap: 0.25rem; }
+.topbar nav a { padding: 0.6rem 0.7rem; min-height: 44px; display: inline-flex; align-items: center; color: var(--ink); text-decoration: none; border-radius: 0.5rem; }
+.topbar nav a:hover { background: var(--accent-wash); }
+
+.preview-bar { background: #FFF3C4; border-bottom: 2px solid #C9A227; padding: 0.6rem 1rem; text-align: center; font-size: 0.95rem; }
+.preview-bar input { font: inherit; padding: 0.2rem 0.4rem; }
+.small-button { padding: 0.35rem 0.9rem !important; min-height: 0 !important; }
+
+main { padding-block: 1rem 2rem; }
+
+.hero { text-align: center; padding: 1.5rem 0 0.5rem; }
+.tagline { color: var(--ink-soft); font-size: 1.15rem; margin: 0 0 1rem; }
+
+.panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.25rem 1.25rem 1rem;
+  margin: 1rem 0;
+}
+.panel > :last-child { margin-bottom: 0.25rem; }
+
+.this-week { border-top: 6px solid var(--accent); }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.8rem; font-weight: 600; color: var(--ink-soft); margin: 0 0 0.35rem; }
+.small { font-size: 0.92rem; color: var(--ink-soft); }
+.plain { padding-left: 1.2rem; }
+.plain li { margin: 0.35rem 0; }
+
+.badge {
+  display: inline-block;
+  border: 1.5px solid var(--accent);
+  color: var(--accent-strong);
+  background: var(--accent-wash);
+  border-radius: 999px;
+  padding: 0.05rem 0.7rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.button {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px;
+  padding: 0.65rem 1.25rem;
+  border-radius: 0.75rem;
+  border: 2px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
+.button.secondary { background: var(--card); color: var(--accent); }
+.button.secondary:hover { background: var(--accent-wash); }
+.buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+.field { display: flex; flex-direction: column; gap: 0.3rem; margin: 0.75rem 0; }
+label { font-weight: 600; }
+select, textarea {
+  font: inherit;
+  color: var(--ink);
+  background: #fff;
+  border: 1.5px solid #9C93A8;
+  border-radius: 0.6rem;
+  padding: 0.6rem 0.7rem;
+  min-height: 48px;
+  max-width: 100%;
+}
+textarea { width: 100%; resize: vertical; margin-top: 0.35rem; }
+.status { min-height: 1.6em; margin: 0.25rem 0; font-weight: 600; }
+
+/* Activity */
+.crumbs { font-size: 0.95rem; margin: 0.5rem 0 0; }
+.activity-head .date { margin-left: 0.5rem; }
+.review { font-size: 0.92rem; color: var(--ink-soft); margin: 0.25rem 0; }
+.review.draft { color: #7A4B00; background: #FFF3C4; border-radius: 0.4rem; padding: 0.2rem 0.5rem; display: inline-block; }
+
+.anchor { background: var(--accent-wash); }
+.sources { list-style: none; padding: 0; margin: 0.75rem 0; }
+.sources li { margin: 0.6rem 0; display: flex; flex-direction: column; }
+.sources a { font-weight: 600; }
+.source-role { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-soft); font-weight: 600; }
+.source-meta { font-size: 0.9rem; color: var(--ink-soft); }
+
+.prompt h2 { font-size: 1.3rem; }
+.prompt h2.statement { font-style: italic; }
+.choices { list-style: none; padding: 0; margin: 0.75rem 0; display: grid; gap: 0.6rem; }
+.choice {
+  width: 100%;
+  display: flex; align-items: flex-start; gap: 0.75rem;
+  text-align: left;
+  min-height: 52px;
+  padding: 0.75rem 0.9rem;
+  border: 2px solid var(--line);
+  border-radius: 0.8rem;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.choice:hover { border-color: var(--accent); }
+.choice .tick {
+  flex: none;
+  width: 1.5rem; height: 1.5rem;
+  border: 2px solid var(--accent);
+  border-radius: 0.35rem;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-weight: 700;
+  margin-top: 0.05rem;
+}
+.choice.on { border-color: var(--accent); background: var(--accent-wash); }
+.choice.on .tick { background: var(--accent); color: #fff; }
+
+.results { border-top: 1px solid var(--line); margin-top: 1rem; padding-top: 0.5rem; }
+.explain { border-left: 4px solid var(--accent); padding: 0.25rem 0 0.25rem 0.9rem; margin: 1rem 0; }
+.explain dl { margin: 0; }
+.explain dt { font-weight: 600; font-size: 0.92rem; margin-top: 0.5rem; }
+.explain dd { margin: 0.1rem 0 0; }
+details { margin: 1rem 0; }
+summary { cursor: pointer; font-weight: 600; color: var(--accent); min-height: 44px; display: list-item; padding: 0.5rem 0; }
+.based-on { font-size: 0.9rem; color: var(--ink-soft); }
+.discuss { background: var(--note-wash); border-radius: 0.75rem; padding: 0.75rem 1rem; margin-top: 1rem; }
+.discuss p { margin: 0.2rem 0; }
+
+.awareness { font-size: 0.95rem; color: var(--ink-soft); border-left: 4px solid var(--line); padding-left: 0.8rem; }
+.link-line { overflow-wrap: anywhere; }
+
+/* Archive */
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; }
+.filters a { padding: 0.5rem 1rem; min-height: 44px; display: inline-flex; align-items: center; border: 1.5px solid var(--accent); border-radius: 999px; text-decoration: none; }
+.filters a[aria-current="page"] { background: var(--accent); color: #fff; }
+.archive { list-style: none; padding: 0; display: grid; gap: 0.75rem; }
+.archive-item { display: flex; flex-direction: column; gap: 0.3rem; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.1rem; text-decoration: none; color: var(--ink); box-shadow: var(--shadow); }
+.archive-item:hover { border-color: var(--accent); }
+.archive-title { font-family: var(--font-heading); font-size: 1.2rem; font-weight: 600; color: var(--accent); }
+.archive-meta { font-size: 0.9rem; color: var(--ink-soft); }
+
+/* Footer: small and quiet */
+.site-footer { padding: 1rem 0 2rem; border-top: 1px solid var(--line); }
+.site-footer p { font-size: 0.8rem; color: var(--ink-soft); margin: 0; text-align: center; }
+.site-footer a { color: var(--ink-soft); }
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
