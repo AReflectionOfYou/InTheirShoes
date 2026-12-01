@@ -1,0 +1,320 @@
+# Dyslexia activities. The format and the rules are in content/README.md.
+#
+# Statements only for now: the approved sources give little guidance on how to respond in
+# everyday situations, so there are no response-style scenes until one does.
+# Keep out: prevalence figures, any "creativity advantage" or "sea of strengths" framing,
+# IQ-discrepancy and diagnostic criteria details, treatments, colored lenses and vision claims,
+# and causes beyond what the IDA 2025 explanation states.
+
+# ---------------------------------------------------------------- dys-001
+
+- id: dys-001
+  topic: dyslexia
+  title: Backward letters
+  anchors:
+    - source: anderson-2020-reversals
+      section: 'Introduction: Dyslexia Myth of "Backwards Reading"'
+    - source: ida-2025-definition
+      section: The definition
+    - source: ida-2025-explanation
+      section: Explanation of the first and fourth sentences
+  summary: >
+    A 2020 review of online dyslexia courses calls the idea that dyslexia means seeing letters or
+    words backward a common myth: many young children reverse letters while learning to read and
+    write, and reversals don't cause reading problems. The International Dyslexia Association's
+    2025 definition puts difficulty with reading and spelling words at the center of dyslexia.
+  prompts:
+    - id: dys-001-p1
+      kind: statement
+      text: People with dyslexia see letters and words backward.
+      based_on:
+        - source: anderson-2020-reversals
+          section: 'Introduction: Dyslexia Myth of "Backwards Reading"'
+      responses:
+        - text: That's a common myth.
+          helps: >
+            It clears away a picture of dyslexia that can get in the way of understanding what
+            reading is actually like for someone.
+          limits: >
+            "Myth" can sound like "nothing to it". Reading and spelling words really is hard for
+            people with dyslexia.
+          their_side: >
+            Being asked "Do you see things backward?" again and again can be tiring, when that
+            isn't the difficulty at all.
+          anchor_says: >
+            The review calls the idea that dyslexia is caused by seeing letters or words backward
+            a prevalent myth.
+        - text: True. That's what dyslexia is.
+          helps: >
+            It's a very widespread belief, so it's understandable to have heard it.
+          limits: >
+            The source says reversals are not what causes reading problems.
+          their_side: >
+            Being explained by a myth can make it harder to get the kind of help that fits.
+          anchor_says: >
+            The review says letter reversals are common in all children learning to read and
+            write, and are not the cause of the reading problems in dyslexia.
+        - text: Partly. Some children with dyslexia do reverse letters, but that isn't the heart of it.
+          helps: >
+            It keeps what is true in the belief, and lets go of what isn't.
+          limits: >
+            It's easy to remember only the first half.
+          their_side: >
+            This answer takes their real experience seriously without reducing them to a
+            stereotype.
+          anchor_says: >
+            The review notes that some children with dyslexia do reverse letters in their writing,
+            but that so do many other children learning to read and write.
+      discuss: Where did you first hear about dyslexia, and what did you picture?
+
+    - id: dys-001-p2
+      kind: statement
+      text: A young child who writes some letters backward probably has dyslexia.
+      based_on:
+        - source: anderson-2020-reversals
+          section: 'Introduction: Dyslexia Myth of "Backwards Reading"'
+        - source: apa-sld
+          section: "Treatment: Getting Help"
+      responses:
+        - text: Not necessarily. Lots of children do this while they're learning.
+          helps: >
+            It saves worry over something that is a normal part of learning to write.
+          limits: >
+            It doesn't mean every reading worry should be brushed aside.
+          their_side: >
+            A child learning to write doesn't need to be labeled for a common mistake.
+          anchor_says: >
+            The review says letter reversals are developmentally common during early literacy in
+            children without dyslexia too.
+        - text: Yes. It's an early warning sign.
+          helps: >
+            It comes from wanting to catch problems early, which is a caring instinct.
+          limits: >
+            The source says reversals are common in all young children, so they don't tell you
+            much on their own.
+          their_side: >
+            Being watched for signs of a problem can make learning feel more stressful.
+          anchor_says: >
+            The review calls reversals developmentally common and says they are not the cause of
+            reading problems.
+        - text: If you're worried about a child's reading, talk with their teacher or ask about an evaluation.
+          helps: >
+            It puts the question with people who can actually answer it.
+          limits: >
+            It takes time, and reversals alone may not be a reason to worry.
+          their_side: >
+            A careful look by a professional is better for a child than guesses from the adults
+            around them.
+          anchor_says: >
+            The American Psychiatric Association says parents should specifically ask for an
+            evaluation if they are concerned.
+      discuss: What do you remember about learning to read and write?
+
+    - id: dys-001-p3
+      kind: statement
+      text: Dyslexia is mostly a problem with eyesight.
+      based_on:
+        - source: ida-2025-definition
+          section: The definition
+        - source: apa-sld
+          section: Diagnosis
+      responses:
+        - text: No. It's mainly about reading and spelling words.
+          helps: >
+            It points to what the definition actually describes.
+          limits: >
+            It's a simplified answer. The definition also mentions speed and accuracy, and other
+            difficulties can come along with it.
+          their_side: >
+            Being understood for what is actually hard can make help easier to find.
+          anchor_says: >
+            The IDA defines dyslexia by difficulties in word reading and/or spelling, involving
+            accuracy, speed or both.
+        - text: Yes. That's why reading is hard.
+          helps: >
+            It's an understandable guess: reading uses the eyes, so it seems natural.
+          limits: >
+            The American Psychiatric Association says learning difficulties like these are not due
+            to vision or hearing problems.
+          their_side: >
+            Being sent down the wrong path can delay the kind of support that fits.
+          anchor_says: >
+            The American Psychiatric Association says, as part of diagnosis, that learning
+            difficulties are not due to other conditions such as vision or hearing problems.
+        - text: It's about reading slowly, whatever the reason.
+          helps: >
+            Speed is part of it, and the definition says so.
+          limits: >
+            Accuracy matters too, and spelling, and the difficulties persist even with teaching
+            that works for classmates.
+          their_side: >
+            "Just slow" can sound like a judgment; the definition describes something more
+            specific.
+          anchor_says: >
+            The IDA definition says the difficulties involve accuracy, speed or both, and persist
+            even with instruction that is effective for the person's peers.
+      discuss: Has this activity changed how you'd describe dyslexia to someone else?
+  review: draft
+  reviewed_by: ""
+  checked: 2026-12-01
+
+# ---------------------------------------------------------------- dys-002
+# Rewritten on 2026-12-01. The spec's statement also said "isn't trying hard enough". Neither the
+# IDA 2025 explanation nor the Annals of Dyslexia paper says anything about effort or motivation,
+# so that half was dropped. What they do say, clearly, is about intelligence and instruction.
+
+- id: dys-002
+  topic: dyslexia
+  title: Smart enough
+  anchors:
+    - source: ida-2025-explanation
+      section: Explanation of the fourth and second sentences
+    - source: ida-2025-annals
+      section: What is not included in the 2025 definition
+  summary: >
+    The International Dyslexia Association's explanation of its 2025 definition says general
+    intelligence has little to do with the reading difficulties in dyslexia, their causes, or how
+    people respond to teaching, and that the difficulties persist even with teaching that works
+    for classmates. The paper behind the definition notes that people with superior intelligence
+    can have dyslexia too.
+  prompts:
+    - id: dys-002-p1
+      kind: statement
+      text: A child who struggles to read just isn't smart enough.
+      based_on:
+        - source: ida-2025-explanation
+          section: Explanation of the fourth sentence
+        - source: ida-2025-annals
+          section: What is not included in the 2025 definition
+      responses:
+        - text: No. Intelligence has little to do with it.
+          helps: >
+            It separates two things that are easy to mix up: how a child reads, and how bright
+            they are.
+          limits: >
+            It doesn't explain what the difficulty is. That's word reading and spelling, which
+            are hard for the child whatever their intelligence.
+          their_side: >
+            A child who struggles to read may already wonder whether they are smart. Hearing
+            "no, that's not what this is" can matter a great deal.
+          anchor_says: >
+            The IDA explanation says general intelligence bears little relationship to the
+            word-level difficulties, their underlying bases, or how students respond to
+            intervention.
+        - text: That's probably part of it.
+          helps: >
+            It's an old idea that many people grew up with, so it's understandable.
+          limits: >
+            The 2025 definition deliberately dropped the reference to "other cognitive abilities"
+            because of evidence like this.
+          their_side: >
+            Children often hear what adults believe about them, even when it isn't said out loud.
+          anchor_says: >
+            The Annals of Dyslexia paper explains that the reference to other cognitive abilities
+            was removed from the definition, and that people with superior intelligence can also
+            have dyslexia.
+        - text: Really bright children can't have dyslexia.
+          helps: >
+            It may come from wanting to reassure a clever child.
+          limits: >
+            The source says the opposite: people with superior intelligence can have dyslexia
+            too, and might be overlooked if people assume they can't.
+          their_side: >
+            A bright child who struggles may not get help that fits, if the people around them
+            assume dyslexia is impossible.
+          anchor_says: >
+            The Annals of Dyslexia paper notes that there are people with superior intelligence
+            who also have dyslexia.
+      discuss: Did you, or someone you know, ever feel judged as "not smart" because of something that was hard?
+
+    - id: dys-002-p2
+      kind: statement
+      text: With good teaching, no child would struggle to read.
+      based_on:
+        - source: ida-2025-explanation
+          section: Explanation of the second sentence
+      responses:
+        - text: Not quite. Dyslexia persists even with teaching that works for classmates.
+          helps: >
+            It takes the blame off the child, and off teachers who are doing a good job for most
+            of the class.
+          limits: >
+            Teaching still matters a lot. The source says effective instruction lessens the risk
+            and supports learning.
+          their_side: >
+            A child whose classmates are thriving with the same lessons may feel it must be their
+            fault. It isn't.
+          anchor_says: >
+            The IDA definition says the difficulties persist even with instruction that is
+            effective for the person's peers.
+        - text: Agreed. If a child struggles, the teaching must be at fault.
+          helps: >
+            Teaching quality really does matter, and the source says ineffective instruction makes
+            difficulties worse.
+          limits: >
+            The definition describes difficulties that continue even when the teaching works for
+            other children.
+          their_side: >
+            Teachers and parents may end up blaming each other while the child still needs help.
+          anchor_says: >
+            The IDA explanation says instruction can make challenges worse when it is ineffective,
+            and reduce risk when it is effective.
+        - text: Good teaching helps everyone, and some children need more targeted support.
+          helps: >
+            It holds on to both things the source says: teaching matters, and some children need
+            more.
+          limits: >
+            It doesn't say what that support looks like. That's a question for teachers and
+            specialists.
+          their_side: >
+            Getting help that fits, rather than more of the same, can be a relief.
+          anchor_says: >
+            The IDA definition says identification and targeted instruction matter at any age, and
+            that support early on is particularly effective.
+      discuss: Who helped you most when something at school was hard?
+
+    - id: dys-002-p3
+      kind: statement
+      text: Dyslexia only affects schoolwork.
+      based_on:
+        - source: ida-2025-explanation
+          section: Explanation of the fifth sentence
+      responses:
+        - text: It can reach further, though not for everyone.
+          helps: >
+            It recognizes that reading touches much of daily life.
+          limits: >
+            It's easy to overstate. The source is clear that not everyone with dyslexia has these
+            effects.
+          their_side: >
+            Having the wider effects recognized can make someone feel understood.
+          anchor_says: >
+            The IDA explanation says dyslexia can affect psychological well-being and employment
+            opportunities, and that the definition neither states nor implies that everyone with
+            dyslexia will experience these effects.
+        - text: Agreed. Once you leave school, it doesn't matter.
+          helps: >
+            It's true that life after school can offer more choice about how much reading a day
+            involves.
+          limits: >
+            The source says dyslexia is not confined to one stage of life.
+          their_side: >
+            An adult who still finds reading hard may feel they should have "grown out of it".
+          anchor_says: >
+            The IDA explanation says dyslexia is not confined to a single stage of life and can
+            affect learning across development, including job skills later on.
+        - text: It affects everything, all the time.
+          helps: >
+            It takes the difficulty seriously.
+          limits: >
+            The source says the wider effects are possible, not certain. Assuming the worst can be
+            as unhelpful as assuming nothing.
+          their_side: >
+            Being treated as if dyslexia defines everything about you can feel limiting.
+          anchor_says: >
+            The IDA explanation says the definition does not state or imply that everyone with
+            dyslexia experiences these secondary effects.
+      discuss: How much reading does an ordinary day involve for you? What would be hardest if reading were hard?
+  review: draft
+  reviewed_by: ""
+  checked: 2026-12-01

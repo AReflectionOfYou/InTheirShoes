@@ -1,0 +1,16 @@
+{
+  "name": "In Their Shoes",
+  "short_name": "In Their Shoes",
+  "description": "A few minutes a week to see the world the way someone else might. Part of A Reflection of You.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF5EA",
+  "theme_color": "#5A3B7A",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

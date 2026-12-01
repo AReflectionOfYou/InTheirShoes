@@ -1,0 +1,505 @@
+# ADHD activities. The format and the rules are in content/README.md.
+#
+# Scenes describe behavior, never a diagnosis: no one in a scene "has ADHD", and nothing suggests
+# the player or anyone they know has it. Keep out: late-onset ADHD, emotional dysregulation as a
+# core symptom, how to define impairment, causes, prevalence, and medication or treatment.
+
+# ---------------------------------------------------------------- adhd-001
+
+- id: adhd-001
+  topic: adhd
+  title: When someone keeps jumping in
+  anchors:
+    - source: nimh-adhd
+      section: What are the symptoms of ADHD?
+    - source: jan-executive-functioning
+      section: Memory
+    - source: jan-adhd
+      section: "Key Accommodations: Time management"
+  summary: >
+    The National Institute of Mental Health lists interrupting others (in conversations, games or
+    meetings) and finishing other people's sentences among the possible signs of ADHD. The Job
+    Accommodation Network, which helps employers and employees with workplace adjustments, offers
+    ideas such as written minutes of meetings and meetings to talk through expectations.
+  prompts:
+    - id: adhd-001-p1
+      kind: scene
+      text: >
+        You are leading a team meeting. One colleague keeps jumping in and finishing other
+        people's sentences, and a few people have stopped trying to speak.
+      based_on:
+        - source: nimh-adhd
+          section: What are the symptoms of ADHD?
+        - source: jan-executive-functioning
+          section: Memory
+        - source: jan-adhd
+          section: "Key Accommodations: Time management"
+      responses:
+        - text: Send written minutes after every meeting, so everyone has the same record to come back to.
+          helps: >
+            Everyone, including the colleague, gets a written record, so no one has to hold every
+            point in their head. Nobody is singled out.
+          limits: >
+            Minutes come after the meeting, so they don't change what happens in the room. The
+            people who stopped speaking may still need a way back in.
+          their_side: >
+            A change that helps the whole group can feel like support rather than a correction.
+          anchor_says: >
+            The Job Accommodation Network lists providing minutes of meetings and trainings among
+            its ideas for people who have trouble with memory at work.
+        - text: Ask the colleague privately, at a calm moment, whether anything would make meetings work better for them.
+          helps: >
+            You learn what is going on instead of guessing, and you show you want the meeting to
+            work for them too.
+          limits: >
+            They may not know what would help, or may not want to talk about it, and that is their
+            choice. It doesn't fix this meeting.
+          their_side: >
+            Being asked in private, rather than corrected in front of others, can feel respectful.
+          anchor_says: >
+            Among its workplace ideas for ADHD, the Job Accommodation Network lists meetings to
+            discuss expectations. It calls its list a sample of possibilities, not a fix for
+            everyone.
+        - text: Tell them, in front of the group, that interrupting is rude.
+          helps: >
+            It may stop the interrupting for now, and the frustration behind it is understandable:
+            being cut off is hard on everyone else in the room.
+          limits: >
+            It treats the behavior as a choice to be disrespectful, which may not be what is going
+            on.
+          their_side: >
+            If it isn't something they are choosing, being called rude in front of colleagues
+            could feel like being judged for something they are struggling with.
+          anchor_says: >
+            NIMH lists interrupting or intruding on others, including in meetings, and finishing
+            other people's sentences among the possible signs of hyperactivity and impulsivity.
+      discuss: Has a meeting ever felt like this to you, from either side of the table?
+
+    - id: adhd-001-p2
+      kind: statement
+      text: Someone who keeps finishing your sentences doesn't care what you have to say.
+      based_on:
+        - source: nimh-adhd
+          section: What are the symptoms of ADHD?
+      responses:
+        - text: That might be true sometimes, but it might be something else entirely.
+          helps: >
+            It leaves room for a kinder explanation while you find out more.
+          limits: >
+            You still don't know the reason, and the interrupting can still be hard to live with.
+          their_side: >
+            Someone who cares a great deal, but finds it hard to wait, would not be reduced to
+            their worst habit.
+          anchor_says: >
+            NIMH lists finishing other people's sentences, and answering questions before they are
+            fully asked, among the possible signs of impulsivity. It does not say these mean a
+            person doesn't care.
+        - text: Agreed. If they cared, they would wait their turn.
+          helps: >
+            It's an understandable first reaction. Being cut off often does feel like not being
+            heard.
+          limits: >
+            It decides what the behavior means without asking, and it may be wrong.
+          their_side: >
+            If waiting is genuinely hard for them, hearing that they don't care could feel unfair
+            and hurtful.
+          anchor_says: >
+            NIMH lists struggling to wait or be patient among the possible signs of hyperactivity
+            and impulsivity.
+        - text: It doesn't matter why. It still affects other people.
+          helps: >
+            It's true that the effect on others matters, whatever the reason. Saying so can help
+            everyone talk about what would work better.
+          limits: >
+            Knowing why can change what is likely to help, and how the conversation feels.
+          their_side: >
+            Being treated as a problem to be managed, without anyone wondering why, can feel
+            lonely.
+          anchor_says: >
+            NIMH describes these behaviors as possible signs, and says a health care provider needs
+            a thorough evaluation to find their cause. It doesn't say the reason changes their
+            effect on others.
+      discuss: Is there someone whose interruptions you might read a little differently now?
+
+    - id: adhd-001-p3
+      kind: scene
+      text: >
+        At a family dinner, a relative answers your question before you've finished asking it,
+        and answers a different question from the one you meant.
+      based_on:
+        - source: nimh-adhd
+          section: What are the symptoms of ADHD?
+      responses:
+        - text: Laugh it off, and finish the question.
+          helps: >
+            It keeps the mood light and gets the conversation back on track without making a big
+            deal of it.
+          limits: >
+            If it happens often and bothers you, laughing it off every time may not be enough.
+          their_side: >
+            A light touch can feel like being accepted rather than corrected.
+          anchor_says: >
+            NIMH lists answering questions before they are fully asked among the possible signs of
+            impulsivity. It gives no advice for dinner-table moments like this one.
+        - text: Stop asking them things.
+          helps: >
+            It avoids the frustration, and it's an understandable reaction after it happens a few
+            times.
+          limits: >
+            It shuts them out of the conversation, and you lose what they would have said.
+          their_side: >
+            Being quietly left out can hurt more than being interrupted back.
+          anchor_says: >
+            NIMH lists this behavior as a possible sign of impulsivity, not of a lack of interest.
+        - text: Later, mention it kindly and ask how they'd like you to handle it next time.
+          helps: >
+            It treats them as someone who can help solve it, and it happens away from an audience.
+          limits: >
+            They may not have noticed, or may feel embarrassed. It works best when it's clearly
+            not a complaint.
+          their_side: >
+            Being asked how they'd like it handled can feel respectful, if it comes across as
+            curiosity rather than criticism.
+          anchor_says: >
+            NIMH lists answering before a question is finished among the possible signs of
+            impulsivity. The source doesn't give advice for this situation; asking is our
+            suggestion, not the source's.
+      discuss: Is there someone in your family who does this, or do you?
+  review: draft
+  reviewed_by: ""
+  checked: 2026-12-01
+
+# ---------------------------------------------------------------- adhd-002
+
+- id: adhd-002
+  topic: adhd
+  title: '"They''re not listening"'
+  anchors:
+    - source: nimh-adhd
+      section: What are the symptoms of ADHD? and How is ADHD diagnosed?
+    - source: wfadhd-consensus-2021
+      section: Abstract
+    - source: wfadhd-consensus-2026
+      section: Abstract
+  summary: >
+    The National Institute of Mental Health lists frequent difficulty listening when spoken to
+    directly, and getting easily distracted, among the possible signs of ADHD, and says that
+    stress, sleep problems, anxiety, depression and other conditions can cause similar symptoms.
+    The World Federation of ADHD's consensus statements, from 2021 and updated in 2026, were
+    written to counter misconceptions that stigmatize people with ADHD.
+  prompts:
+    - id: adhd-002-p1
+      kind: statement
+      text: A friend who seems not to hear you when you speak to them directly just doesn't care.
+      based_on:
+        - source: nimh-adhd
+          section: What are the symptoms of ADHD? and How is ADHD diagnosed?
+      responses:
+        - text: It might not be about caring. Ask rather than conclude.
+          helps: >
+            Asking lets your friend tell you what is going on, which is more reliable than a
+            guess. The source points this way: it names several very different possible causes.
+          limits: >
+            They may not know themselves, or may not want to say. Asking doesn't make the problem
+            go away.
+          their_side: >
+            Being asked, rather than judged, can make it easier to say what is really going on.
+          anchor_says: >
+            NIMH lists trouble listening when spoken to directly among the possible signs of
+            inattention, and says stress, sleep disorders, anxiety, depression and other
+            conditions can cause similar symptoms.
+        - text: Agreed. If they cared, they would listen.
+          helps: >
+            It's an understandable feeling. Not being heard by a friend hurts.
+          limits: >
+            It settles on one explanation when the source lists many.
+          their_side: >
+            If they do care and are struggling, being told they don't could push them away.
+          anchor_says: >
+            NIMH lists difficulty listening when spoken to directly among the possible signs of
+            inattention. It doesn't say it reflects how much a person cares.
+        - text: They must just be tired.
+          helps: >
+            It's a generous guess, and tiredness can matter: sleep problems are on the source's
+            list.
+          limits: >
+            It's still a guess. The source lists several possible causes, and only the person
+            (and, if needed, a health care provider) can say which applies.
+          their_side: >
+            A kind guess is better than a harsh one, but being asked might still feel better than
+            being explained.
+          anchor_says: >
+            NIMH says stress, sleep disorders, anxiety, depression and other physical conditions or
+            illnesses can cause symptoms similar to ADHD, and that a thorough evaluation is needed
+            to find the cause.
+      discuss: Has a friend ever misread you this way, or have you misread a friend?
+
+    - id: adhd-002-p2
+      kind: scene
+      text: >
+        You're telling a family member about your day. Halfway through, you can see their mind
+        has wandered somewhere else.
+      based_on:
+        - source: nimh-adhd
+          section: What are the symptoms of ADHD?
+      responses:
+        - text: Pause, and ask if now is a good time, or if you should tell them later.
+          helps: >
+            It gives them an easy way back in, without blame, and lets them choose a better
+            moment.
+          limits: >
+            It can feel awkward, and if it happens every time, a pause alone won't fix it.
+          their_side: >
+            A gentle pause can feel like being given a hand rather than being caught out.
+          anchor_says: >
+            NIMH lists getting easily distracted by unrelated thoughts among the possible signs of
+            inattention. The source doesn't give advice for this; pausing is our suggestion.
+        - text: Keep going and hope they catch up.
+          helps: >
+            It avoids an awkward moment, and sometimes people do tune back in.
+          limits: >
+            They may miss the part that mattered most to you, and you may be left feeling unheard.
+          their_side: >
+            They may realize later that they missed something important and feel bad about it.
+          anchor_says: >
+            NIMH lists difficulty listening when spoken to directly, and getting distracted by
+            unrelated thoughts, among the possible signs of inattention.
+        - text: Say, "You never listen to me."
+          helps: >
+            It's honest about how you feel, and that feeling is real and understandable.
+          limits: >
+            "Never" is likely to start an argument, and it treats wandering attention as a choice.
+          their_side: >
+            If their attention drifts without their meaning it to, this could feel like being
+            blamed for something they can't easily control.
+          anchor_says: >
+            NIMH describes difficulty listening and getting easily distracted as possible signs of
+            inattention, not as choices.
+      discuss: Is there a time of day, or a place, where conversations go better in your family?
+
+    - id: adhd-002-p3
+      kind: statement
+      text: Getting ADHD wrong doesn't really hurt anyone.
+      based_on:
+        - source: wfadhd-consensus-2021
+          section: Abstract
+        - source: wfadhd-consensus-2026
+          section: Abstract
+      responses:
+        - text: It can. Misconceptions can stigmatize the people they're about.
+          helps: >
+            It takes seriously how assumptions can affect someone's life.
+          limits: >
+            Knowing that misconceptions harm people doesn't tell you which of your own beliefs are
+            misconceptions. That takes checking good sources.
+          their_side: >
+            People who live with ADHD may have felt the weight of other people's assumptions for
+            years.
+          anchor_says: >
+            The 2021 consensus statement says misconceptions about ADHD stigmatize affected people,
+            and was written to challenge them. Its 2026 update has the same goal of reducing
+            misconceptions and stigma.
+        - text: It's just a difference of opinion.
+          helps: >
+            It's fair to want room for different views, and not every question about ADHD is
+            settled.
+          limits: >
+            The consensus statements were written precisely because some common beliefs about ADHD
+            run against the evidence.
+          their_side: >
+            Being the subject of an "opinion" that affects how people treat you can feel unfair.
+          anchor_says: >
+            The 2021 statement gathered conclusions with a strong evidence base to challenge
+            misconceptions; the 2026 update has 252 such statements.
+        - text: It only matters to doctors.
+          helps: >
+            It's true that diagnosis is a job for health care professionals, not for friends and
+            family.
+          limits: >
+            Stigma happens in everyday life (at work, at school, at home), not only in a
+            doctor's office.
+          their_side: >
+            Most of a person's day is spent with family, friends and colleagues, not doctors.
+          anchor_says: >
+            The 2021 consensus statement says misconceptions stigmatize affected people, not only
+            that they affect care.
+      discuss: Is there something you used to believe about ADHD that you've since changed your mind about?
+  review: draft
+  reviewed_by: ""
+  checked: 2026-12-01
+
+# ---------------------------------------------------------------- adhd-003
+
+- id: adhd-003
+  topic: adhd
+  title: The missed lunch
+  anchors:
+    - source: nimh-adhd
+      section: What are the symptoms of ADHD?
+    - source: jan-adhd
+      section: "Key Accommodations: Time management"
+    - source: jan-executive-functioning
+      section: Time Management, Memory, and Organization and Prioritization
+  summary: >
+    The National Institute of Mental Health lists forgetting daily activities and important
+    things, such as appointments, among the possible signs of ADHD. The Job Accommodation Network
+    suggests tools such as calendars, timers, to-do lists and e-mail reminders at work, and
+    letting a co-worker add or double-check calendar entries. These are workplace ideas, but they
+    may carry over to plans with family and friends.
+  prompts:
+    - id: adhd-003-p1
+      kind: scene
+      text: >
+        A family member has forgotten a lunch you planned together, again. You're tempted to tell
+        them they never make an effort.
+      based_on:
+        - source: nimh-adhd
+          section: What are the symptoms of ADHD?
+        - source: jan-adhd
+          section: "Key Accommodations: Time management"
+        - source: jan-executive-functioning
+          section: Time Management
+      responses:
+        - text: Suggest a shared calendar entry, with a reminder the day before.
+          helps: >
+            It puts the plan somewhere both of you can see, and the reminder does the
+            remembering. Setting it up together makes it a shared plan, not a test.
+          limits: >
+            It only works if they want it and use the calendar. It doesn't take away the
+            disappointment of this time.
+          their_side: >
+            A practical offer can feel like you're on their side, rather than keeping a record
+            of their failures.
+          anchor_says: >
+            The Job Accommodation Network lists calendars and timers among its time management
+            ideas, and suggests letting a co-worker add entries to someone's calendar or
+            double-check them.
+        - text: Tell them you were disappointed, and ask what would help next time.
+          helps: >
+            It's honest about how you feel and still treats them as part of the solution.
+          limits: >
+            They may not know what would help, and that can take a few tries to work out.
+          their_side: >
+            Hearing how you felt, together with a real question, can be easier to take in than an
+            accusation.
+          anchor_says: >
+            NIMH lists forgetting appointments and other important things among the possible
+            signs of inattention. The source doesn't give advice for families; asking is our
+            suggestion.
+        - text: Tell them they never make an effort.
+          helps: >
+            It's an understandable reaction. Being forgotten hurts, and it's natural to want them
+            to know.
+          limits: >
+            It assumes forgetting is a choice, and "never" tends to start a fight rather than solve
+            anything.
+          their_side: >
+            If they forget things they care about, being told they don't try could feel deeply
+            unfair.
+          anchor_says: >
+            NIMH lists forgetting daily activities and important things, such as appointments,
+            among the possible signs of inattention, not as a sign of not caring.
+        - text: Give up on making plans with them.
+          helps: >
+            It protects you from more disappointment, which is understandable after it happens
+            again and again.
+          limits: >
+            You both lose the time together, which is what the lunch was for.
+          their_side: >
+            Being quietly dropped could feel like losing someone, without ever knowing why.
+          anchor_says: >
+            The Job Accommodation Network's list suggests tools that make plans easier to keep,
+            rather than dropping them. It describes its ideas as a sample of possibilities.
+      discuss: Is there someone you'd like to make plans with more often? What might make it easier?
+
+    - id: adhd-003-p2
+      kind: statement
+      text: If someone forgets plans with you, it means you're not important to them.
+      based_on:
+        - source: nimh-adhd
+          section: What are the symptoms of ADHD?
+      responses:
+        - text: Not necessarily. Forgetting can have causes that have nothing to do with you.
+          helps: >
+            It keeps you from reading a meaning into it that may not be there.
+          limits: >
+            It doesn't stop the hurt, and sometimes there really is a problem in the relationship.
+            Talking is the only way to know.
+          their_side: >
+            Someone who forgets things they care about would hate for that to be read as not
+            caring.
+          anchor_says: >
+            NIMH lists forgetting appointments and other important things among the possible
+            signs of inattention, and says stress, sleep problems, anxiety, depression and other
+            conditions can cause similar symptoms.
+        - text: Agreed. People remember what matters to them.
+          helps: >
+            It's a common belief, and it often feels true in the moment.
+          limits: >
+            The source lists forgetting important things (appointments, not just small details)
+            as a possible sign of inattention.
+          their_side: >
+            They may be forgetting other important things too, and feeling bad about it.
+          anchor_says: >
+            NIMH lists forgetting daily activities, such as chores, errands and events, and other
+            important things, such as appointments and phone calls, among the possible signs of
+            inattention.
+        - text: It depends on whether it keeps happening.
+          helps: >
+            It's fair to notice patterns rather than react to one missed plan.
+          limits: >
+            A pattern still doesn't tell you the reason. Something that keeps happening might be
+            hard for them, not a choice.
+          their_side: >
+            If it keeps happening, they may already be frustrated with themselves.
+          anchor_says: >
+            NIMH says signs need to be present for some time, and in more than one setting, before
+            a health care provider would consider ADHD. Only a provider can make that judgment.
+      discuss: When someone forgets something important to you, how do you usually react?
+
+    - id: adhd-003-p3
+      kind: scene
+      text: >
+        You're organizing a family get-together. One relative often loses track of the details,
+        like the time, what to bring, or the new address.
+      based_on:
+        - source: jan-executive-functioning
+          section: Memory, and Organization and Prioritization
+        - source: jan-adhd
+          section: "Key Accommodations: Time management"
+      responses:
+        - text: Send everyone the details in writing, with a short checklist and a reminder e-mail the day before.
+          helps: >
+            Everyone gets the same written details and a reminder, so no one is singled out.
+          limits: >
+            It doesn't help if the message gets lost in a busy inbox. Some people do better with a
+            phone call.
+          their_side: >
+            Having the details to look back at can take some pressure off.
+          anchor_says: >
+            The Job Accommodation Network lists written instructions and checklists, and e-mail
+            reminders, among its workplace ideas.
+        - text: Ask them how they like to keep track of plans, and send the details that way.
+          helps: >
+            It fits the help to what already works for them.
+          limits: >
+            It takes a little more effort from you, and they may not have a system yet.
+          their_side: >
+            Being asked what works for you is a sign that someone wants you there.
+          anchor_says: >
+            The Job Accommodation Network suggests timers, apps and calendars, and stresses that
+            its list is only a sample: what helps differs from person to person.
+        - text: Leave them out of the planning and just tell them when to show up.
+          helps: >
+            It may make the planning simpler, and it's an understandable shortcut.
+          limits: >
+            They still need the time and the address, and they miss the fun of planning together.
+          their_side: >
+            Being left out of plans can feel like being treated as unreliable.
+          anchor_says: >
+            The Job Accommodation Network's ideas aim to help people take part, with tools like
+            to-do lists and reminders, rather than leave them out.
+      discuss: What helps you remember plans? Would the same thing help someone you know?
+  review: draft
+  reviewed_by: ""
+  checked: 2026-12-01

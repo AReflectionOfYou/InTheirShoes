@@ -1,0 +1,22 @@
+# Topics. Each topic is a self-contained set: its own activities file in content/activities/,
+# its own sources, and its own go-live decision.
+#
+#   id:      used in activity files and in js/config.js TOPIC_ORDER
+#   badge:   the small label every activity shows
+#   family:  the wider family of conditions, for the About page
+#   live:    true serves this topic's reviewed activities on the published site; false keeps the
+#            whole topic out (it still shows in preview.html)
+
+- id: adhd
+  badge: ADHD
+  name: ADHD
+  family: Attention-deficit/hyperactivity disorder.
+  live: true
+
+- id: dyslexia
+  badge: Dyslexia
+  name: Dyslexia
+  family: >
+    Dyslexia is one of the specific learning disorders, often called learning differences. The
+    others are dysgraphia (writing) and dyscalculia (math), which this app does not cover yet.
+  live: false

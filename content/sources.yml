@@ -1,0 +1,209 @@
+# Every source an activity may use. Activities name sources by `id`.
+#
+#   title, publisher, date: shown to players on the anchor card. `date` is the page's own
+#                   publication, revision or last-updated date, or "No date shown".
+#   url:            the link players open
+#   checked:        the date the link and what the activity relies on were last checked
+#                   (YYYY-MM-DD). The build check fails for any activity that relies on a source
+#                   checked more than 12 months ago.
+#   verified:       yes (opened and read), or partial (only part could be read; see notes)
+#   notes:          what was checked, and anything a reviewer should know
+#
+# Recheck every source at least twice a year, and whenever a new edition of a consensus
+# statement or definition appears. Retire or refresh a source more than about two years old when a
+# newer edition exists, or when its page moves or changes meaning.
+
+# ---------------------------------------------------------------- ADHD
+
+- id: nimh-adhd
+  title: "Attention-Deficit/Hyperactivity Disorder: What You Need to Know"
+  publisher: National Institute of Mental Health (NIMH)
+  date: Revised 2024
+  url: https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know
+  checked: 2026-12-01
+  verified: yes
+  notes: >
+    NIH Publication No. 24-MH-8300. Section "What are the symptoms of ADHD?" lists, among signs of
+    inattention, frequent difficulty listening when spoken to directly, getting easily
+    distracted by unrelated thoughts, and forgetting daily activities and important things such
+    as appointments; among signs of hyperactivity and impulsivity, struggling to wait,
+    interrupting or intruding on others in conversations, games or meetings, and finishing
+    other people's sentences. Section "How is ADHD diagnosed?" says stress, sleep disorders,
+    anxiety, depression and other conditions can cause similar symptoms, and that symptoms must
+    occur in two or more settings for at least 6 months.
+
+- id: cdc-adhd-symptoms
+  title: Symptoms of ADHD
+  publisher: Centers for Disease Control and Prevention (CDC)
+  date: Updated June 1, 2026
+  url: https://www.cdc.gov/adhd/signs-symptoms/index.html
+  checked: 2026-12-01
+  verified: yes
+  notes: >
+    Published May 15, 2024; updated June 1, 2026; reviewed July 30, 2026. Written about children.
+    Says there is no single test for ADHD, and that sleep disorders, anxiety, depression and some
+    learning disabilities can have similar symptoms. Not used by an activity yet.
+
+- id: jan-adhd
+  title: "Attention Deficit/Hyperactivity Disorder (ADHD)"
+  publisher: Job Accommodation Network (JAN), a service of the U.S. Department of Labor's Office of Disability Employment Policy
+  date: No date shown
+  url: https://askjan.org/disabilities/Attention-Deficit-Hyperactivity-Disorder-AD-HD.cfm
+  checked: 2026-12-01
+  verified: yes
+  notes: >
+    Workplace accommodation ideas. Under "Key Accommodations", Time management: meetings to
+    discuss expectations, to-do lists, and assistive technology such as timers, apps and
+    calendars. It calls its list "only a sample of the possibilities". The page does NOT mention
+    an agenda before meetings or a note-taker, so no activity says it does.
+
+- id: jan-executive-functioning
+  title: Executive Functioning Deficits
+  publisher: Job Accommodation Network (JAN), a service of the U.S. Department of Labor's Office of Disability Employment Policy
+  date: No date shown
+  url: https://askjan.org/articles/Executive-Functioning-Deficits.cfm
+  checked: 2026-12-01
+  verified: yes
+  notes: >
+    Linked from the JAN ADHD page; it names ADHD among the conditions it covers. Under "Memory":
+    providing minutes of meetings and trainings, allowing a recorder, written instructions and
+    checklists, sticky notes as reminders. Under "Time Management": a wall calendar, and letting a
+    co-worker or supervisor add or double-check calendar entries. Under "Organization and
+    Prioritization": e-mail reminders.
+
+- id: wfadhd-consensus-2021
+  title: "The World Federation of ADHD International Consensus Statement: 208 Evidence-based Conclusions about the Disorder"
+  publisher: "Faraone, S. V., et al. Neuroscience & Biobehavioral Reviews 128:789-818"
+  date: "2021"
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8328933/
+  checked: 2026-12-01
+  verified: yes
+  notes: >
+    DOI 10.1016/j.neubiorev.2021.01.022. The abstract says misconceptions about ADHD stigmatize
+    affected people, and that the statement was written to challenge them. Read alongside the
+    2026 update, and prefer the update where they differ.
+
+- id: wfadhd-consensus-2026
+  title: "The World Federation of ADHD International Consensus Statement: 2026 Update"
+  publisher: "Faraone, S. V., et al. Neuroscience & Biobehavioral Reviews 193:107083"
+  date: November 2026
+  url: https://doi.org/10.1016/j.neubiorev.2026.107083
+  checked: 2026-12-01
+  verified: partial
+  notes: >
+    PubMed 43044899; online November 17, 2026. The full text is behind a subscription, so only
+    the abstract (read through Europe PMC) is used: 252 statements, written with the goal of
+    reducing misconceptions and stigma around ADHD. Whether it settles anything on the
+    keep-out list (late onset, emotional dysregulation, impairment) could not be checked.
+
+- id: chadd-nrc
+  title: About the National Resource Center on ADHD
+  publisher: CHADD
+  date: No date shown
+  url: https://chadd.org/about-nrc/
+  checked: 2026-12-01
+  verified: yes
+  notes: >
+    A program of CHADD, primarily funded through a cooperative agreement with the CDC, working
+    with CHADD's Professional Advisory Board. CHADD is an advocacy organization: use it only
+    where a second approved source supports the same point. Not used by an activity yet.
+
+- id: nice-ng87
+  title: "Attention deficit hyperactivity disorder: diagnosis and management (NG87)"
+  publisher: National Institute for Health and Care Excellence (NICE)
+  date: Last updated November 24, 2026
+  url: https://www.nice.org.uk/guidance/ng87
+  checked: 2026-12-01
+  verified: yes
+  notes: Published March 14, 2018; last updated and last reviewed November 24, 2026. Not used by an activity yet.
+
+- id: aus-adhd-guideline-2023
+  title: The Australian evidence-based clinical practice guideline for attention deficit hyperactivity disorder
+  publisher: "May, T., et al. Australian & New Zealand Journal of Psychiatry 57(8):1101-1116"
+  date: "2023"
+  url: https://doi.org/10.1177/00048674231166329
+  checked: 2026-12-01
+  verified: yes
+  notes: Details confirmed in Crossref and Europe PMC (PMID 37254562, open access). Not used by an activity yet.
+
+# ---------------------------------------------------------------- Dyslexia
+
+- id: ida-2025-definition
+  title: Definition of Dyslexia
+  publisher: International Dyslexia Association (IDA)
+  date: Adopted October 22, 2025
+  url: https://dyslexiaida.org/definition-of-dyslexia/
+  checked: 2026-12-01
+  verified: yes
+  notes: >
+    The current definition: difficulties in word reading and/or spelling, involving accuracy,
+    speed or both, that persist even with instruction that is effective for the person's peers.
+    The older address (/2025-dyslexia-definition-project/) now shows "Page not found".
+
+- id: ida-2025-explanation
+  title: "Explanation: 2025 Dyslexia Definition Explanation"
+  publisher: International Dyslexia Association (IDA)
+  date: No date shown (explains the October 2025 definition)
+  url: https://dyslexiaida.org/explanation-2025-dyslexia-definition-explanation/
+  checked: 2026-12-01
+  verified: yes
+  notes: >
+    Walks through the definition sentence by sentence. It says general intelligence bears little
+    relationship to the word-level difficulties, their causes or how people respond to
+    instruction; that difficulties persist even with instruction that works for classmates; that
+    visual processing is among a range of other difficulties that can go with dyslexia; and that
+    secondary effects can reach well-being and work, though not for everyone. It says nothing
+    about effort, motivation or "not trying".
+
+- id: ida-2025-annals
+  title: "Defining dyslexia: 2025 revision"
+  publisher: "Catts, H. W., Haynes, C. W., and Joshi, R. M. Annals of Dyslexia 76(3):409-437"
+  date: "2026"
+  url: https://doi.org/10.1007/s11881-026-00363-4
+  checked: 2026-12-01
+  verified: yes
+  notes: >
+    The paper behind the IDA definition, read through Europe PMC (PMC13759596). Section "What is
+    not included in the 2025 definition" explains why "other cognitive abilities" was dropped and
+    says people with superior intelligence can also have dyslexia. A short correction was
+    published on May 28, 2026 (same issue, page 438). No mention of effort or motivation.
+
+- id: anderson-2020-reversals
+  title: A Review of Online Dyslexia Learning Modules
+  publisher: "Anderson, A., Sarlo, G. L., Pearlstein, H., and McGrath, L. M. Frontiers in Education 5"
+  date: July 14, 2020
+  url: https://www.frontiersin.org/articles/10.3389/feduc.2020.00118/full
+  checked: 2026-12-01
+  verified: yes
+  notes: >
+    Peer-reviewed. Introduction, subsection 'Dyslexia Myth of "Backwards Reading"': calls the idea
+    that dyslexia is caused by seeing letters or words backwards a prevalent myth; some children
+    with dyslexia do reverse letters when writing, but reversals are common in all children
+    learning to read and write, and are not the cause of reading problems.
+
+- id: apa-sld
+  title: What Is Specific Learning Disorder?
+  publisher: American Psychiatric Association
+  date: Reviewed March 2024
+  url: https://www.psychiatry.org/patients-families/specific-learning-disorder/what-is-specific-learning-disorder
+  checked: 2026-12-01
+  verified: yes
+  notes: >
+    Physician review dated March 2024. Under "Diagnosis": learning difficulties are not due to
+    other conditions such as intellectual disability or vision or hearing problems. Under
+    "Treatment: Getting Help": parents should ask for an evaluation if they are concerned. Notes
+    that "learning difference" is a popular term because it does not label children as
+    disordered.
+
+- id: nichd-sld-consensus
+  title: "Understanding, educating, and supporting children with specific learning disabilities: 50 years of science and practice"
+  publisher: "Grigorenko, E. L., et al. American Psychologist 75(1):37-51"
+  date: "2020"
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6851403/
+  checked: 2026-12-01
+  verified: partial
+  notes: >
+    By the principal investigators of the NICHD-funded Learning Disabilities Research Centers.
+    The first third was read in full and the rest only in summary. It describes the lack of
+    evidence that learning disabilities vary with IQ. No guidance for families was found. Not
+    used by an activity yet.
